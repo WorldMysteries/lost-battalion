@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Доказательства — Исчезнувший батальон, Галлиполи 1915</title>
+  <meta name="description" content="Источники по «исчезнувшему батальону»: донесение Гамильтона, турецкие списки пленных, отчёт капеллана Эдвардса 1919 года, мемориал Хеллеса.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a class="site-nav__brand" href="index.html"> Исчезнувший батальон</a>
+    <a class="site-nav__link" href="index.html">Главная</a>
+    <a class="site-nav__link" href="timeline.html">Таймлайн</a>
+    <a class="site-nav__link" href="theories.html">Версии</a>
+    <a class="site-nav__link" href="evidence.html">Доказательства</a>
+  </nav>
+
+  <header class="hero">
+    <p class="hero__era">Восемь источников · одна картина</p>
+    <h1 class="hero__title">Доказательства</h1>
+    <p class="hero__lead">
+      Судьбу батальона восстановили документы двух армий, письма пленных, полевое
+      расследование 1919 года и мемориальные панели. Нажмите на карточку, чтобы
+      прочитать полный разбор источника.
+    </p>
+  </header>
+
+  <main>
+    <section class="evidence-grid" id="evidence" aria-label="Карточки доказательств">
+      <!-- Карточки рендерятся из js/data.js -->
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer__word">ANAFARTA · 12.VIII.1915</p>
+    <p>Интерактивная хронология «исчезнувшего батальона». Чистый HTML + CSS + JavaScript.</p>
+    <p>Факты: донесения Гамильтона, пресса 1915–1916 гг., отчёт капеллана Эдвардса (1919), османские списки пленных, CWGC.</p>
+  </footer>
+
+  <!-- Всплывающее окно -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__card">
+      <button class="modal__close" data-close aria-label="Закрыть">&times;</button>
+      <p class="modal__date" id="modalDate"></p>
+      <h3 class="modal__title" id="modalTitle"></h3>
+      <p class="modal__badge" id="modalBadge"></p>
+      <ul class="modal__details" id="modalDetails"></ul>
+      <p class="modal__fact" id="modalFact"></p>
+      <div class="modal__nav">
+        <button class="modal__navbtn" id="modalPrev">← Предыдущее</button>
+        <button class="modal__navbtn" id="modalNext">Следующее →</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="/script.js"></script>
+</body>
+</html>
